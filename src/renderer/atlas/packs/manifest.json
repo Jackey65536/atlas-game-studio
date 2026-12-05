@@ -1,0 +1,515 @@
+[
+  {
+    "id": "2048",
+    "title": "2048",
+    "zh": "2048",
+    "genre": "puzzle",
+    "source": "https://github.com/gabrielecirulli/2048/tree/478b6ec346e3787f589e4af751378d06ded4cbbc",
+    "params": [
+      {
+        "id": "startTiles",
+        "label": "Starting tiles",
+        "min": 1,
+        "max": 8,
+        "step": 1,
+        "default": 2
+      }
+    ],
+    "skins": []
+  },
+  {
+    "id": "lantern-hop",
+    "title": "Lantern Hop",
+    "zh": "灯笼跳跃",
+    "genre": "platformer",
+    "source": "https://github.com/nexu-io/OpenGame/tree/657f4934bb5c8408c88598537e74e14dac46d016/templates/games/lantern-hop",
+    "params": [
+      {
+        "id": "speed",
+        "label": "Run speed",
+        "min": 0.5,
+        "max": 2,
+        "step": 0.1,
+        "default": 1
+      },
+      {
+        "id": "jump",
+        "label": "Jump power",
+        "min": 0.7,
+        "max": 1.5,
+        "step": 0.05,
+        "default": 1
+      },
+      {
+        "id": "gravity",
+        "label": "Gravity",
+        "min": 0.5,
+        "max": 1.5,
+        "step": 0.05,
+        "default": 1
+      },
+      {
+        "id": "gap",
+        "label": "Roof gaps",
+        "min": 0.6,
+        "max": 1.8,
+        "step": 0.1,
+        "default": 1
+      }
+    ],
+    "skins": [
+      {
+        "id": "original",
+        "name": "Lantern village"
+      },
+      {
+        "id": "xmas",
+        "name": "Christmas"
+      },
+      {
+        "id": "space",
+        "name": "Outer space"
+      },
+      {
+        "id": "sea",
+        "name": "Under the sea"
+      }
+    ]
+  },
+  {
+    "id": "comet-guard",
+    "title": "Comet Guard",
+    "zh": "彗星守卫",
+    "genre": "shooter",
+    "source": "https://github.com/nexu-io/OpenGame/tree/657f4934bb5c8408c88598537e74e14dac46d016/templates/games/comet-guard",
+    "params": [
+      {
+        "id": "ship",
+        "label": "Ship speed",
+        "min": 0.5,
+        "max": 2,
+        "step": 0.1,
+        "default": 1
+      },
+      {
+        "id": "fire",
+        "label": "Fire rate",
+        "min": 0.5,
+        "max": 3,
+        "step": 0.1,
+        "default": 1
+      },
+      {
+        "id": "comet",
+        "label": "Comet speed",
+        "min": 0.5,
+        "max": 2,
+        "step": 0.1,
+        "default": 1
+      },
+      {
+        "id": "spawn",
+        "label": "Comet rate",
+        "min": 0.5,
+        "max": 3,
+        "step": 0.1,
+        "default": 1
+      }
+    ],
+    "skins": [
+      {
+        "id": "original",
+        "name": "Orbital station"
+      },
+      {
+        "id": "sea",
+        "name": "Deep sea"
+      },
+      {
+        "id": "candy",
+        "name": "Candy nebula"
+      },
+      {
+        "id": "forest",
+        "name": "Dusk forest"
+      }
+    ]
+  },
+  {
+    "id": "gate-legion",
+    "title": "Gate Legion",
+    "zh": "草原军团",
+    "genre": "casual",
+    "source": "https://github.com/nexu-io/OpenGame/tree/657f4934bb5c8408c88598537e74e14dac46d016/templates/games/gate-legion",
+    "params": [
+      {
+        "id": "speed",
+        "label": "March speed",
+        "min": 0.5,
+        "max": 2,
+        "step": 0.1,
+        "default": 1
+      },
+      {
+        "id": "army",
+        "label": "Starting army",
+        "min": 4,
+        "max": 40,
+        "step": 1,
+        "default": 12
+      },
+      {
+        "id": "foe",
+        "label": "Enemy army",
+        "min": 0.5,
+        "max": 1.5,
+        "step": 0.05,
+        "default": 1
+      }
+    ],
+    "skins": [
+      {
+        "id": "original",
+        "name": "Grassland legion"
+      },
+      {
+        "id": "robot",
+        "name": "Robot legion"
+      },
+      {
+        "id": "pirate",
+        "name": "Pirate crew"
+      },
+      {
+        "id": "ninja",
+        "name": "Ninja clan"
+      }
+    ]
+  },
+  {
+    "id": "glyph-garden",
+    "title": "Glyph Garden",
+    "zh": "符花庭园",
+    "genre": "casual",
+    "source": "https://github.com/nexu-io/OpenGame/tree/657f4934bb5c8408c88598537e74e14dac46d016/templates/games/glyph-garden",
+    "params": [
+      {
+        "id": "moves",
+        "label": "Moves",
+        "min": 10,
+        "max": 60,
+        "step": 1,
+        "default": 24
+      },
+      {
+        "id": "target",
+        "label": "Target score",
+        "min": 1000,
+        "max": 4000,
+        "step": 100,
+        "default": 2200
+      },
+      {
+        "id": "points",
+        "label": "Points per match",
+        "min": 0.5,
+        "max": 3,
+        "step": 0.1,
+        "default": 1
+      }
+    ],
+    "skins": [
+      {
+        "id": "original",
+        "name": "Moon garden"
+      },
+      {
+        "id": "gems",
+        "name": "Gem cave"
+      },
+      {
+        "id": "sea",
+        "name": "Seashells"
+      },
+      {
+        "id": "bakery",
+        "name": "Sweet shop"
+      }
+    ]
+  },
+  {
+    "id": "lane-turret",
+    "title": "Lane Turret",
+    "zh": "星港三线炮台",
+    "genre": "strategy",
+    "source": "https://github.com/nexu-io/OpenGame/tree/657f4934bb5c8408c88598537e74e14dac46d016/templates/games/lane-turret",
+    "params": [
+      {
+        "id": "lives",
+        "label": "Lives",
+        "min": 1,
+        "max": 15,
+        "step": 1,
+        "default": 7
+      },
+      {
+        "id": "fire",
+        "label": "Fire rate",
+        "min": 0.5,
+        "max": 3,
+        "step": 0.1,
+        "default": 1
+      },
+      {
+        "id": "enemy",
+        "label": "Enemy speed",
+        "min": 0.5,
+        "max": 2,
+        "step": 0.1,
+        "default": 1
+      },
+      {
+        "id": "spawn",
+        "label": "Enemy rate",
+        "min": 0.5,
+        "max": 2,
+        "step": 0.1,
+        "default": 1
+      }
+    ],
+    "skins": [
+      {
+        "id": "original",
+        "name": "Starport"
+      },
+      {
+        "id": "navy",
+        "name": "Naval battle"
+      },
+      {
+        "id": "garden",
+        "name": "Garden"
+      },
+      {
+        "id": "castle",
+        "name": "Castle"
+      }
+    ]
+  },
+  {
+    "id": "neon-drift",
+    "title": "Neon Drift",
+    "zh": "霓虹漂移",
+    "genre": "racing",
+    "source": "https://github.com/nexu-io/OpenGame/tree/657f4934bb5c8408c88598537e74e14dac46d016/templates/games/neon-drift",
+    "params": [
+      {
+        "id": "speed",
+        "label": "Car speed",
+        "min": 0.5,
+        "max": 2,
+        "step": 0.1,
+        "default": 1
+      },
+      {
+        "id": "traffic",
+        "label": "Traffic",
+        "min": 0.5,
+        "max": 3,
+        "step": 0.1,
+        "default": 1
+      },
+      {
+        "id": "steer",
+        "label": "Steering",
+        "min": 0.5,
+        "max": 2,
+        "step": 0.1,
+        "default": 1
+      },
+      {
+        "id": "recharge",
+        "label": "Boost recharge",
+        "min": 0.5,
+        "max": 3,
+        "step": 0.1,
+        "default": 1
+      }
+    ],
+    "skins": [
+      {
+        "id": "original",
+        "name": "Neon highway"
+      },
+      {
+        "id": "rally",
+        "name": "Desert rally"
+      },
+      {
+        "id": "snow",
+        "name": "Snowy night"
+      },
+      {
+        "id": "toy",
+        "name": "Toy cars"
+      }
+    ]
+  },
+  {
+    "id": "pin-rescue",
+    "title": "Pin Rescue",
+    "zh": "熔金拔针",
+    "genre": "casual",
+    "source": "https://github.com/nexu-io/OpenGame/tree/657f4934bb5c8408c88598537e74e14dac46d016/templates/games/pin-rescue",
+    "params": [
+      {
+        "id": "time",
+        "label": "Time per level",
+        "min": 8,
+        "max": 40,
+        "step": 1,
+        "default": 17
+      },
+      {
+        "id": "fall",
+        "label": "Fall speed",
+        "min": 0.5,
+        "max": 2,
+        "step": 0.1,
+        "default": 1
+      },
+      {
+        "id": "lava",
+        "label": "Lava amount",
+        "min": 0.5,
+        "max": 2,
+        "step": 0.1,
+        "default": 1
+      }
+    ],
+    "skins": [
+      {
+        "id": "original",
+        "name": "Treasure vault"
+      },
+      {
+        "id": "space",
+        "name": "Space station"
+      },
+      {
+        "id": "candy",
+        "name": "Candy shop"
+      },
+      {
+        "id": "sea",
+        "name": "Under the sea"
+      }
+    ]
+  },
+  {
+    "id": "slime-swell",
+    "title": "Slime Swell",
+    "zh": "史莱姆膨胀城",
+    "genre": "casual",
+    "source": "https://github.com/nexu-io/OpenGame/tree/657f4934bb5c8408c88598537e74e14dac46d016/templates/games/slime-swell",
+    "params": [
+      {
+        "id": "time",
+        "label": "Round time",
+        "min": 30,
+        "max": 120,
+        "step": 5,
+        "default": 60
+      },
+      {
+        "id": "speed",
+        "label": "Slime speed",
+        "min": 0.5,
+        "max": 2,
+        "step": 0.1,
+        "default": 1
+      },
+      {
+        "id": "rival",
+        "label": "Rival speed",
+        "min": 0.5,
+        "max": 3,
+        "step": 0.1,
+        "default": 1
+      }
+    ],
+    "skins": [
+      {
+        "id": "original",
+        "name": "Slime city"
+      },
+      {
+        "id": "dino",
+        "name": "Dino island"
+      },
+      {
+        "id": "halloween",
+        "name": "Halloween"
+      }
+    ]
+  },
+  {
+    "id": "stack-the-moon",
+    "title": "Stack the Moon",
+    "zh": "叠叠月",
+    "genre": "casual",
+    "source": "https://github.com/nexu-io/OpenGame/tree/657f4934bb5c8408c88598537e74e14dac46d016/templates/games/stack-the-moon",
+    "params": [
+      {
+        "id": "speed",
+        "label": "Stone speed",
+        "min": 0.5,
+        "max": 2,
+        "step": 0.1,
+        "default": 1
+      },
+      {
+        "id": "width",
+        "label": "Stone width",
+        "min": 0.6,
+        "max": 1.4,
+        "step": 0.05,
+        "default": 1
+      },
+      {
+        "id": "perfect",
+        "label": "Perfect window",
+        "min": 0.5,
+        "max": 3,
+        "step": 0.1,
+        "default": 1
+      },
+      {
+        "id": "goal",
+        "label": "Target height",
+        "min": 10,
+        "max": 60,
+        "step": 5,
+        "default": 30
+      }
+    ],
+    "skins": [
+      {
+        "id": "original",
+        "name": "Moon tower"
+      },
+      {
+        "id": "candy",
+        "name": "Cake tower"
+      },
+      {
+        "id": "ice",
+        "name": "Ice tower"
+      },
+      {
+        "id": "pagoda",
+        "name": "Wooden pagoda"
+      }
+    ]
+  }
+]

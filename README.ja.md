@@ -1,3 +1,29 @@
+# Atlas Game Studio
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+ゲームを選んで遊び、自分の作品に作り替えましょう。OhMyGame のプロジェクト管理に OpenGame のパラメーター調整とテーマ、Game Source Atlas のソース検索を組み合わせたローカル Web 版です。
+
+**編集可能なゲーム 10 本 · ソース URL 16,445 件 · ZIP 出力 · ゲームの調整にモデルのキーは不要**
+
+![Atlas Game Studio](docs/atlas/remix.png)
+
+## Node.js 22.22.1 · Bun 1.4.5
+
+```sh
+git clone https://github.com/Jackey65536/atlas-game-studio.git
+cd atlas-game-studio
+bun install --frozen-lockfile
+bun run atlas
+```
+
+同じパソコンで [Atlas Game Studio](http://127.0.0.1:43220/) を開きます。モデル設定は後回しにできます。ゲームを選んで調整し、プロジェクトとして保存するか ZIP をダウンロードしてください。ソース検索からリポジトリの URL を含む AI 用の下書きも作成できます。送信にはモデル接続が必要です。
+
+[起動方法、制限事項、出典と索引の更新](docs/atlas/README.md)
+
+<details>
+<summary>OhMyGame のオリジナル版の説明とダウンロード</summary>
+
 <div align="center">
 
 <a href="https://ohmygame.ai"><img src="docs/assets/banner.webp" alt="OhMyGame：AI でゲームを作るためのオープンソーススタジオ" width="100%" /></a>
@@ -116,3 +142,5 @@ Issue とプルリクエストを歓迎します。`dev` からブランチを�
 ## ライセンス
 
 [Apache-2.0](LICENSE)。OhMyGame の名称とロゴはライセンスの対象外です。
+
+</details>

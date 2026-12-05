@@ -352,7 +352,7 @@ export function AppSidebar({ active, onNavigate }: { active?: SidebarActive; onN
         <div className="sidebar-head">
           <button type="button" className="sidebar-brand" aria-label={t("sidebar.brandHome")} onClick={() => onNavigate("home")}>
             {/* Collapsed, the logo stands alone above the project icons, at their size as in a project's rail. */}
-            <BrandLogo size={collapsed ? 32 : 22} /><span>OhMyGame</span>
+            <BrandLogo size={collapsed ? 32 : 22} /><span>Atlas Studio</span>
           </button>
           {/* Expanded, search is an icon at the brand row's end; collapsed, it heads the icons. */}
           {collapsed ? null : <IconButton size="sm" label={t("sidebar.search")} title={`${t("sidebar.search")} ${shortcut("k")}`} onClick={openCommandMenu}>

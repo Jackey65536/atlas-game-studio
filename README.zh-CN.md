@@ -1,3 +1,29 @@
+# Atlas Game Studio
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+选一款游戏，先试玩，再改成自己的作品。这个本地 Web 版基于 OhMyGame，整合了 OpenGame 的调参、换主题功能和 Game Source Atlas 的源码索引。
+
+**10 款可改编游戏 · 16,445 条源码地址 · ZIP 导出 · 改编无需模型密钥**
+
+![Atlas Game Studio](docs/atlas/remix.png)
+
+## Node.js 22.22.1 · Bun 1.4.5
+
+```sh
+git clone https://github.com/Jackey65536/atlas-game-studio.git
+cd atlas-game-studio
+bun install --frozen-lockfile
+bun run atlas
+```
+
+在本机打开 [Atlas Game Studio](http://127.0.0.1:43220/)，首次使用可选“先逛逛，稍后配置”。选择游戏，拖动滑杆，再点“保存为我的项目”或“下载 ZIP”。源码库的“交给 AI 参考”会生成带仓库链接的草稿，连接模型后可发送。
+
+[启动说明、功能边界、项目致谢与索引更新](docs/atlas/README.md)
+
+<details>
+<summary>OhMyGame 上游说明与原版下载</summary>
+
 <div align="center">
 
 <a href="https://ohmygame.ai/zh/"><img src="docs/assets/banner.webp" alt="OhMyGame：用 AI 做游戏的开源工作室" width="100%" /></a>
@@ -116,3 +142,5 @@ bun run dev:desktop    # 或者 Electron 桌面应用
 ## 许可证
 
 [Apache-2.0](LICENSE)。OhMyGame 的名称和标志不在许可证授权范围内。
+
+</details>

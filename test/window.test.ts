@@ -109,7 +109,7 @@ describe("desktop window", () => {
   it("names the main window after the app through the renderer page's title", async () => {
     // The window sets no title of its own, so Electron shows this one in the taskbar and window switcher.
     const html = await readFile(path.resolve(import.meta.dirname, "../index.html"), "utf8");
-    expect(html.match(/<title>([^<]*)<\/title>/)?.[1]).toBe("OhMyGame");
+    expect(html.match(/<title>([^<]*)<\/title>/)?.[1]).toBe("Atlas Game Studio");
   });
 
   it("uses a native title bar to keep Playtest window controls outside the game on macOS", async () => {

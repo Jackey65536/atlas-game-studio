@@ -113,7 +113,7 @@ it("translates both onboarding steps and preserves provider names", async () => 
   root = createRoot(host);
   const props = { onStepChange: vi.fn(), onFinish: vi.fn() };
   await act(async () => root!.render(<Onboarding step="welcome" {...props} />));
-  expect(host.querySelector("h1")?.textContent).toBe("欢迎使用 OhMyGame");
+  expect(host.querySelector("h1")?.textContent).toBe("欢迎使用 Atlas Game Studio");
   expect(
     host.querySelector('[role="radiogroup"][aria-label="主题"]')?.textContent,
   ).toBe("跟随系统浅色深色");

@@ -1,3 +1,4 @@
+import { AtlasStudio } from "./atlas/studio.js";
 import { useReadyRuntimeGeneration } from "./runtime-connection.js";
 import { CircleHelp, Plus, RefreshCw } from "./icons.js";
 import { lazy, Suspense, useEffect, useState } from "react";
@@ -112,6 +113,7 @@ export function Home({ onNavigate, onOpen, onOpenGame }: HomeProps) {
       <main className="home-page">
         <WindowDragRegion />
         <div className="home-body">
+          {window.location.origin === "http://127.0.0.1:43220" && <AtlasStudio onOpen={onOpen} />}
           {firstRun ? <header className="home-first">
             <div className="home-first-copy">
               <h1 id="home-first-heading">{t("home.firstTitle")}</h1>

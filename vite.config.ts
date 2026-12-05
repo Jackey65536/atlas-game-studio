@@ -69,7 +69,7 @@ export default defineConfig({
     watch: { ignored: ["**/.data/**", "**/dist/**"] },
     proxy: {
       "/api": {
-        target: "http://127.0.0.1:43110",
+        target: process.env.DAEMON_PORT === "43210" ? "http://127.0.0.1:43210" : "http://127.0.0.1:43110",
         changeOrigin: false,
         rewrite: (path) => path.replace(/^\/api/, ""),
       },

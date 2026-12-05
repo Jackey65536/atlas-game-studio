@@ -438,7 +438,7 @@ describe("first-run screens", () => {
     ).toHaveLength(2);
     expect(stepButton("welcome").getAttribute("aria-current")).toBe("step");
     expect(container.querySelector("h1")?.textContent).toBe(
-      "Welcome to OhMyGame",
+      "Welcome to Atlas Game Studio",
     );
     await act(async () => stepButton("connect").click());
     expect(change).toHaveBeenLastCalledWith("connect");
@@ -447,7 +447,7 @@ describe("first-run screens", () => {
     await act(async () => stepButton("welcome").click());
     expect(change).toHaveBeenLastCalledWith("welcome");
     expect(container.querySelector("h1")?.textContent).toBe(
-      "Welcome to OhMyGame",
+      "Welcome to Atlas Game Studio",
     );
     expect(api.cancelModelAuth).toHaveBeenCalledWith("operation");
     await act(async () => stepButton("connect").click());
@@ -503,7 +503,7 @@ describe("first-run screens", () => {
     ].find((item) => item.textContent === "简体中文")!;
     await act(async () => zhButton.click());
     expect(container.querySelector("h1")?.textContent).toBe(
-      "欢迎使用 OhMyGame",
+      "欢迎使用 Atlas Game Studio",
     );
     expect(button("继续").disabled).toBe(false);
   });
