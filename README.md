@@ -4,7 +4,9 @@
 
 Pick a game, play it and make your own version. This local Web fork combines OhMyGame’s project workspace, OpenGame’s tuning and themes, and the Game Source Atlas index.
 
-**10 editable games · 16,445 searchable source URLs · ZIP export · No model key required for remixing**
+**312 editable games · 16,445 source URLs · ZIP export · No API key required for remixing**
+
+Version 2 adds 302 Web games and 934 controls. Choose **AI picks** or search for **Falling Down**. Drag a slider to restart the preview. The first launch of each new template downloads and verifies its pinned GitHub source. Local AI suggestions are optional.
 
 ![Atlas Game Studio](docs/atlas/remix.png)
 

@@ -1,6 +1,23 @@
 // English is the source language. Add every UI string here first.
 const en = {
   atlas: {
+    "analyze": "Select controls with local AI",
+    "analyzing": "Analyzing…",
+    "modelError": "No verified suggestions. Check Ollama and qwen2.5:0.5b. The current controls still work.",
+    "filter": "Template origin",
+    "all": "All templates",
+    "amount": "{{total}} games",
+    "auto": "Auto-generated",
+    "ai": "AI picks",
+    "static": "Source analysis",
+    "built": "Bundled",
+    "only": "Remixable only",
+    "controls": "{{kind}} · {{count}} controls",
+    "initial": "Default {{value}}",
+    "reload": "Changes restart the preview. Progress resets on reload.",
+    "review": "Check asset and code rights before sharing.",
+    "unavailable": "Could not verify the source. Check your GitHub connection.",
+    "fetching": "Preparing a verified local copy. First use requires GitHub access…",
     "templates": "Remix games",
     "catalog": "Source atlas",
     "lead": "Choose a game, try it, then make your own version.",

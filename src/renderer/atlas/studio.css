@@ -47,3 +47,8 @@
 .atlas .atlas-workbench fieldset > input { flex: none; }
 .atlas-workbench fieldset > small { margin-bottom: auto; }
 .atlas-workbench fieldset > label input { box-sizing: border-box; }
+.atlas .atlas-library input[type="checkbox"] { width: auto; accent-color: var(--color-accent); }
+.atlas-card-title, .atlas-workbench label small { overflow-wrap: anywhere; }
+.atlas .atlas-workbench fieldset { max-height: min(78vh, 840px); overflow-y: auto; }
+.atlas .atlas-workbench fieldset > small { margin-bottom: 0; }
+.atlas-workbench iframe { max-height: 78vh; }

@@ -2,6 +2,23 @@ import type en from "./en.js";
 
 const zhCN: typeof en = {
   atlas: {
+    "analyze": "用本地 AI 推荐参数",
+    "analyzing": "分析中…",
+    "modelError": "未获得有效建议，请检查 Ollama 和 qwen2.5:0.5b。现有参数仍可使用。",
+    "filter": "模板来源",
+    "all": "全部模板",
+    "amount": "{{total}} 款游戏",
+    "auto": "自动生成",
+    "ai": "AI 精选",
+    "static": "源码提取",
+    "built": "内置模板",
+    "only": "只看可改编",
+    "controls": "{{kind}} · {{count}} 项参数",
+    "initial": "默认 {{value}}",
+    "reload": "调节后自动重启试玩，进度将重置。",
+    "review": "发布作品前，请分别核实素材和代码授权。",
+    "unavailable": "源码下载或校验失败，请检查 GitHub 连接。",
+    "fetching": "正在校验本地副本，首次使用需从 GitHub 下载…",
     "templates": "可改编游戏",
     "catalog": "源码库",
     "lead": "选一个游戏，边玩边改，保存成自己的作品。",

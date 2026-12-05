@@ -6,7 +6,12 @@ export interface Game {
   zh: string;
   source: string;
   genre: string;
-  params: { id: string; label: string; min: number; max: number; step: number; default: number }[];
+  digest?: string;
+  model?: string;
+  license?: string;
+  cover?: boolean;
+  url?: string;
+  params: { id: string; zh?: string; recommended?: boolean; file?: string; start?: number; label: string; min: number; max: number; step: number; default: number }[];
   skins: { id: string; name: string }[];
 }
 export interface Reference { name: string; url: string; keywords: string; genre: string; engine: string; license: string }
@@ -57,5 +62,8 @@ export function urlFor(game: Game, choices: Choices, kind: "play" | "export") {
   const url = new URL(base + "/" + kind + "/" + game.id + (kind === "play" ? "/index.html" : ""));
   url.searchParams.set("skin", choices.skin);
   for (const [name, value] of Object.entries(choices.params)) url.searchParams.set(name, String(value));
+  if (game.digest && kind === "play") {
+    return base + "/play/" + game.id + "/" + encodeURIComponent(url.searchParams.toString()) + "/index.html";
+  }
   return url.href;
 }
